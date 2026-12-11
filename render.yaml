@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: placementpulse
+    runtime: python
+    plan: free
+    buildCommand: pip install --no-cache-dir -r requirements.txt && python -c "from src.ingest.build_index import get_embedding_model; get_embedding_model()"
+    startCommand: uvicorn src.app.main:app --host 0.0.0.0 --port $PORT --workers 1 --limit-concurrency 12
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: GROQ_API_KEY
+        sync: false
+      - key: APP_ENV
+        value: production
+      - key: MODEL_CACHE_DIR
+        value: .model_cache

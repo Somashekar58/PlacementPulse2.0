@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PlacementPulse – MIT Mysore Placement Assistant</title>
+<meta name="description" content="A clear, grounded view of four years of MIT Mysore placement data. Explore company and department trends, rankings, and verified offer counts.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script></head>
+<body>
+<div class="wm" aria-hidden="true">MIT<br>Mysore</div>
+<div class="workspace">
+<aside class="side-nav" aria-label="Main navigation">
+ <div class="side-brand"><span class="side-mark">P</span><span>Placement<span>Pulse</span><small>MIT MYSORE</small></span></div>
+ <div class="nav-caption">WORKSPACE</div>
+ <button class="side-link selected" data-view="overview"><span>▦</span>Dashboard</button>
+ <button class="side-link" data-view="compare"><span>⇄</span>Compare branches</button>
+ <button class="side-link" data-view="rankings"><span>♧</span>Recruiters</button>
+ <button class="side-link" data-view="assistant"><span>✦</span>Placement assistant</button>
+ <div class="side-spacer"></div>
+ <div class="sidebar-card"><div class="live-dot"></div><b>Official data</b><p>Four academic years<br>1,560 recorded offers</p></div>
+ <button class="side-link" data-view="help"><span>ⓘ</span>About PlacementPulse</button>
+</aside>
+<div class="wrap">
+<header>
+ <div class="logo"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4338ca"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><path d="M3 12 15 6l12 6-12 6z"/><path d="M8 15.5v5c4 3 10 3 14 0v-5M27 12v7"/><circle class="tw" cx="27" cy="21.5" r="1.8" fill="#e9a60c" stroke="none"/></svg></div>
+ <div class="brand"><h1>PlacementPulse</h1><span class="pill">MIT Mysore Placement Assistant (2022–23 to 2025–26)</span></div>
+ <div class="top-search"><span>⌕</span><input id="global-search" placeholder="Search companies, branches, years…" aria-label="Search placement data"><kbd>Enter</kbd></div>
+ <button class="icon-btn" id="notifications" aria-label="Notifications" title="Placement updates">♧<i></i></button>
+ <div class="profile-chip"><span class="profile-avatar">M</span><span><b>Placement Office</b><small>MIT Mysore</small></span><span class="chevron">⌄</span></div>
+ <button class="tbtn theme-control" id="theme">◐</button>
+</header>
+<div class="notification-popover" id="notification-popover" hidden><b>Placement updates</b><div><span class="notice-icon blue">↗</span><span><strong>Four years of records</strong><small>Browse verified placement trends</small></span></div><div><span class="notice-icon green">✓</span><span><strong>Data privacy protected</strong><small>Student names are never stored</small></span></div></div>
+<nav class="dashboard-tabs" aria-label="Dashboard views"><button class="tab-btn on" data-tab="overview">Overview</button><button class="tab-btn" data-tab="compare">Compare</button></nav>
+<main id="overview-panel">
+<div class="glass trust"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f9d8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+<div><b>Verified numbers.</b> Every statistic is pre-calculated from official placement records. The assistant does no math of its own and no student personal data is stored.</div></div>
+
+<section class="glass hero"><div><div class="eyebrow"><span></span> PLACEMENT OVERVIEW · 2022–23 — 2025–26</div><h2>Placement data,<br>made <span class="hero-accent">clear.</span></h2><p>Four years of verified campus outcomes. Explore the companies, branches, and trends shaping the next move.</p><div class="hb"><button class="go" onclick="document.querySelector('#q').focus()">Ask PlacementPulse <span>↗</span></button><button class="tbtn" onclick="document.querySelector('#rk').scrollIntoView({behavior:'smooth'})">Explore rankings</button></div></div><div class="hero-orbit" aria-hidden="true"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="hero-monogram">P<span>+</span></div><span class="orbit-node node-a">↗</span><span class="orbit-node node-b">✦</span><span class="orbit-node node-c">✓</span></div>
+</section>
+<div class="glass tick"><div class="trk" id="trk"></div></div>
+<div class="kpis" id="kpis"></div>
+
+<h2><svg width="26" height="26" viewBox="0 0 24 24" fill="#8b5cf6" stroke="#8b5cf6" stroke-width="1.5" stroke-linejoin="round"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/></svg>Ask PlacementPulse</h2>
+<div class="glass ask"><svg class="ab" viewBox="0 0 130 80" aria-hidden="true"><g class="fa"><rect x="30" y="4" width="92" height="42" rx="16" fill="#4f46e5"/><path d="M108 44l12 14-22-8z" fill="#3730a3"/><circle class="dt" cx="58" cy="25" r="4" fill="#fff"/><circle class="dt" style="animation-delay:.2s" cx="76" cy="25" r="4" fill="#fff"/><circle class="dt" style="animation-delay:.4s" cx="94" cy="25" r="4" fill="#fff"/></g><g class="fc2"><rect x="2" y="48" width="44" height="26" rx="12" fill="#0f9d8f"/><path d="M14 61l6 6 12-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>
+ <div class="box"><div class="voice-controls"><label for="language-mode">Language</label><select id="language-mode" aria-label="Response language"><option value="auto">Auto</option><option value="en">English</option><option value="kn">&#3221;&#3240;&#3277;&#3240;&#3233;</option></select><label class="speak-toggle"><input type="checkbox" id="auto-speak"> Voice Reply Mode</label></div><div class="in">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="url(#sg)" stroke-width="2" stroke-linejoin="round"><defs><linearGradient id="sg"><stop stop-color="#4338ca"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>
+  <input id="q" aria-label="Your question" placeholder="Ask about companies, departments or years…" autocomplete="off">
+  <button class="mic-btn" id="mic" type="button" aria-label="Start voice input" title="Speak your question">🎙</button>
+  <button class="go" id="ask"><span>Ask PlacementPulse</span><svg style="display:none" width="0" height="0"></svg></button>
+ </div></div>
+ <div class="waveform" id="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="chips" id="chips"></div><div class="chips" id="kn-chips"></div>
+</div>
+<div class="qa">
+ <div class="glass ans" id="ans"></div>
+ <div class="glass empty" id="empty"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" stroke="#f43f5e" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="14"/><path d="m34 34 12 12M18 24h12"/></svg><h3>Not available in the placement data</h3><p>PlacementPulse only answers from official placement records for 2022–23 to 2025–26. Salary, individual students and years outside this range are out of scope. Try asking about companies, departments or yearly trends.</p></div>
+</div>
+
+<h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Placement analytics</h2>
+<div class="grid2">
+ <div class="glass cc"><h3>Year-wise placement trend</h3><div class="sub">Total offers and unique placed students per year</div><div id="c1"></div></div>
+ <div class="glass cc"><h3>Department-wise four-year trend</h3><div class="sub">Offers per department. Tap a name to hide or show it</div><div class="leg" id="leg"></div><div id="c2"></div></div>
+ <div class="glass cc"><h3>Top recruiting companies</h3><div class="sub">Total offers across all four years</div><div id="c3"></div></div>
+ <div class="glass cc"><h3>Department share</h3><div class="sub">Share of all offers, 2022–23 to 2025–26</div><div class="don" id="c4"></div></div>
+</div>
+
+<h2 id="rk"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e9a60c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg>Rankings</h2>
+<div class="glass tool"><div class="seg" id="yseg"></div><select id="dsel" aria-label="Department"></select></div>
+<section class="glass filter-panel"><div><strong>Recruiter cohort</strong><div class="filter-pills" id="cohort-pills"></div></div><div><strong>Branch reach</strong><div class="filter-pills" id="reach-pills"></div></div></section>
+<div class="grid2">
+ <div class="glass tbw"><div class="export-bar"><h3>Company-wise ranking</h3><div><button class="tbtn export-csv" data-table="t1">Export CSV</button><button class="tbtn print-btn">Print / Save PDF</button></div></div><table id="t1"></table></div>
+ <div class="glass tbw"><div class="export-bar"><h3>Department-wise ranking</h3><div><button class="tbtn export-csv" data-table="t2">Export CSV</button><button class="tbtn print-btn">Print / Save PDF</button></div></div><table id="t2"></table></div>
+</div>
+</main>
+<main id="compare-panel" hidden>
+ <h2>Head-to-head comparison</h2>
+ <section class="glass compare-controls"><label>Compare <select id="compare-kind"><option value="department">Branches</option><option value="company">Companies</option></select></label><label>First <select id="compare-a"></select></label><label>Second <select id="compare-b"></select></label></section>
+ <div id="compare-cards" class="compare-cards"></div>
+ <section class="glass compare-chart"><h3>Offers and unique placed students by academic year</h3><div class="sub">Separate series for each selected branch or company</div><div class="compare-legend" id="compare-legend"></div><div id="compare-trend"></div></section>
+ <section class="glass tbw compare-table-wrap"><div class="export-bar"><h3>Comparison table</h3><div><button class="tbtn export-csv" data-table="compare-table">Export CSV</button><button class="tbtn print-btn">Print / Save PDF</button></div></div><table id="compare-table"></table></section>
+</main>
+<footer>Verified MIT Mysore placement records (2022–23 to 2025–26). All statistics are pre-calculated in Python with zero student PII.</footer>
+</div>
+ </div>
+<div id="tip"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
