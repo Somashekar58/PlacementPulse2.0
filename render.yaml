@@ -15,3 +15,5 @@ services:
         value: production
       - key: MODEL_CACHE_DIR
         value: .model_cache
+      - key: PROCESSED_DIR
+        value: data/processed

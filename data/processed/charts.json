@@ -1,0 +1,536 @@
+{
+  "years": [
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "year_totals": [
+    {
+      "academic_year": "2022-23",
+      "total_offers": 347,
+      "unique_placed_students": 309,
+      "distinct_companies": 56,
+      "offers_per_placed_student": 1.123
+    },
+    {
+      "academic_year": "2023-24",
+      "total_offers": 232,
+      "unique_placed_students": 217,
+      "distinct_companies": 60,
+      "offers_per_placed_student": 1.069
+    },
+    {
+      "academic_year": "2024-25",
+      "total_offers": 379,
+      "unique_placed_students": 330,
+      "distinct_companies": 38,
+      "offers_per_placed_student": 1.148
+    },
+    {
+      "academic_year": "2025-26",
+      "total_offers": 602,
+      "unique_placed_students": 519,
+      "distinct_companies": 85,
+      "offers_per_placed_student": 1.16
+    }
+  ],
+  "department_trends": {
+    "AI": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 46,
+        "unique_placed_students": 40
+      }
+    ],
+    "BCA": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 14,
+        "unique_placed_students": 14
+      }
+    ],
+    "CIVIL": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 14,
+        "unique_placed_students": 14
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 21,
+        "unique_placed_students": 21
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 8,
+        "unique_placed_students": 8
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 92,
+        "unique_placed_students": 86
+      }
+    ],
+    "CSBS": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 24,
+        "unique_placed_students": 21
+      }
+    ],
+    "CSE": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 85,
+        "unique_placed_students": 67
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 34,
+        "unique_placed_students": 27
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 59,
+        "unique_placed_students": 49
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 93,
+        "unique_placed_students": 73
+      }
+    ],
+    "DS": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 28,
+        "unique_placed_students": 24
+      }
+    ],
+    "ECE": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 59,
+        "unique_placed_students": 54
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 15,
+        "unique_placed_students": 14
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 85,
+        "unique_placed_students": 73
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 115,
+        "unique_placed_students": 98
+      }
+    ],
+    "ISE": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 66,
+        "unique_placed_students": 57
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 29,
+        "unique_placed_students": 26
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 30,
+        "unique_placed_students": 27
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 40,
+        "unique_placed_students": 32
+      }
+    ],
+    "MBA": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 71,
+        "unique_placed_students": 71
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 73,
+        "unique_placed_students": 72
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 108,
+        "unique_placed_students": 107
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 61,
+        "unique_placed_students": 59
+      }
+    ],
+    "MCA": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 27,
+        "unique_placed_students": 26
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 36,
+        "unique_placed_students": 34
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 56,
+        "unique_placed_students": 33
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 33,
+        "unique_placed_students": 33
+      }
+    ],
+    "Mechanical": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 25,
+        "unique_placed_students": 20
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 24,
+        "unique_placed_students": 23
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 33,
+        "unique_placed_students": 33
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 56,
+        "unique_placed_students": 39
+      }
+    ]
+  },
+  "retention_cohorts": {
+    "Loyal": {
+      "company_count": 1,
+      "total_offers": 20,
+      "unique_placed_students": 20
+    },
+    "Returning": {
+      "company_count": 9,
+      "total_offers": 309,
+      "unique_placed_students": 309
+    },
+    "New Entrant": {
+      "company_count": 75,
+      "total_offers": 439,
+      "unique_placed_students": 439
+    },
+    "Churned": {
+      "company_count": 122,
+      "total_offers": 792,
+      "unique_placed_students": 792
+    }
+  },
+  "branch_diversity_counts": {
+    "Campus-Wide": {
+      "company_count": 19,
+      "total_offers": 522
+    },
+    "Multi-Branch": {
+      "company_count": 39,
+      "total_offers": 526
+    },
+    "Single-Branch": {
+      "company_count": 149,
+      "total_offers": 512
+    }
+  },
+  "multi_offer_ratios": {
+    "by_year": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 347,
+        "unique_placed_students": 309,
+        "offers_per_placed_student": 1.123
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 232,
+        "unique_placed_students": 217,
+        "offers_per_placed_student": 1.069
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 379,
+        "unique_placed_students": 330,
+        "offers_per_placed_student": 1.148
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 602,
+        "unique_placed_students": 519,
+        "offers_per_placed_student": 1.16
+      }
+    ],
+    "by_department": [
+      {
+        "department": "AI",
+        "total_offers": 46,
+        "unique_placed_students": 40,
+        "offers_per_placed_student": 1.15
+      },
+      {
+        "department": "BCA",
+        "total_offers": 14,
+        "unique_placed_students": 14,
+        "offers_per_placed_student": 1.0
+      },
+      {
+        "department": "CIVIL",
+        "total_offers": 135,
+        "unique_placed_students": 129,
+        "offers_per_placed_student": 1.047
+      },
+      {
+        "department": "CSBS",
+        "total_offers": 24,
+        "unique_placed_students": 21,
+        "offers_per_placed_student": 1.143
+      },
+      {
+        "department": "CSE",
+        "total_offers": 271,
+        "unique_placed_students": 216,
+        "offers_per_placed_student": 1.255
+      },
+      {
+        "department": "DS",
+        "total_offers": 28,
+        "unique_placed_students": 24,
+        "offers_per_placed_student": 1.167
+      },
+      {
+        "department": "ECE",
+        "total_offers": 274,
+        "unique_placed_students": 239,
+        "offers_per_placed_student": 1.146
+      },
+      {
+        "department": "ISE",
+        "total_offers": 165,
+        "unique_placed_students": 142,
+        "offers_per_placed_student": 1.162
+      },
+      {
+        "department": "MBA",
+        "total_offers": 313,
+        "unique_placed_students": 309,
+        "offers_per_placed_student": 1.013
+      },
+      {
+        "department": "MCA",
+        "total_offers": 152,
+        "unique_placed_students": 126,
+        "offers_per_placed_student": 1.206
+      },
+      {
+        "department": "Mechanical",
+        "total_offers": 138,
+        "unique_placed_students": 115,
+        "offers_per_placed_student": 1.2
+      }
+    ]
+  },
+  "top_company_overlaps": [
+    {
+      "academic_year": "2024-25",
+      "company_a": "Teachnook",
+      "company_b": "WizzyBox",
+      "shared_students": 6
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Emmvee Energy",
+      "company_b": "Foxconn",
+      "shared_students": 6
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "NBS Bio Scientific Pvt. Ltd",
+      "company_b": "Pricol Precision Products Pvt. Ltd",
+      "shared_students": 6
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Intrainz Innovation",
+      "company_b": "Launched Global",
+      "shared_students": 5
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Intrainz Innovation",
+      "company_b": "Skyra",
+      "shared_students": 5
+    },
+    {
+      "academic_year": "2022-23",
+      "company_a": "TCS Ninja",
+      "company_b": "Tecnotree",
+      "shared_students": 4
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Emmvee Energy",
+      "company_b": "Leepra Technologies Pvt Ltd",
+      "shared_students": 4
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Intrainz Innovation",
+      "company_b": "Skillumni",
+      "shared_students": 4
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Launched Global",
+      "company_b": "Skyra",
+      "shared_students": 4
+    },
+    {
+      "academic_year": "2022-23",
+      "company_a": "E and Y",
+      "company_b": "IOPEX Technologies",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2022-23",
+      "company_a": "IOPEX Technologies",
+      "company_b": "Tech Mahindra",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Emmvee Energy",
+      "company_b": "Tata Electronics",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Launched Global",
+      "company_b": "Skillumni",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2024-25",
+      "company_a": "Skillumni",
+      "company_b": "Skyra",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Awign",
+      "company_b": "Sr'S Adyapan Edutech Private Limited",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Codeyoung",
+      "company_b": "Dhee Coding",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Dhee Coding",
+      "company_b": "SMG Ventures",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Emmvee Energy",
+      "company_b": "Tycoon Innovative Technology",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Pentagon Space",
+      "company_b": "rProcess",
+      "shared_students": 3
+    },
+    {
+      "academic_year": "2025-26",
+      "company_a": "Sr'S Adyapan Edutech Private Limited",
+      "company_b": "rProcess",
+      "shared_students": 3
+    }
+  ]
+}

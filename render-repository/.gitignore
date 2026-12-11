@@ -1,0 +1,37 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local model cache & generated artifacts
+.model_cache/
+data/chroma/
+data/.versions/
+data/.active_version.json
+dist/
+data/processed/
+data/Placements-Summary-*.xlsx
+!data/chroma/
+!data/chroma/**
+!data/processed/
+data/processed/*
+!data/processed/chunks.json
+!data/processed/charts.json
+!data/processed/rankings.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+docs/PlacementPulse_Synopsis.md

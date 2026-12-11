@@ -22,6 +22,7 @@ In Render, select **New + > Blueprint** and connect that repository. Render read
 | `GROQ_API_KEY` | Yes for generated answers and voice transcription | Create a key in the Groq console; store it as a secret in Render. Without it, grounded fact fallback works, but generation and speech-to-text do not. |
 | `APP_ENV` | Set by `render.yaml` | `production` |
 | `MODEL_CACHE_DIR` | Set by `render.yaml` | `.model_cache` |
+| `PROCESSED_DIR` | Set by `render.yaml` | `data/processed`, the committed dashboard and retrieval snapshots. |
 | `ADMIN_PASSWORD` | Optional | Strong unique password to enable `/admin/ingest`; leave unset to keep coordinator uploads disabled. |
 | `GEMINI_API_KEY` | Optional | Gemini API key for secondary answer generation if Groq is unavailable. |
 | `UPSTASH_REDIS_REST_URL` | Optional | Upstash Redis REST URL for shared chat caching and rate limits. Set together with its token. |
@@ -30,6 +31,8 @@ In Render, select **New + > Blueprint** and connect that repository. Render read
 | `ALLOWED_ORIGINS` | No | Leave blank for the combined Render app. For a separate frontend, use its exact HTTPS origin(s), comma-separated. |
 
 Render provides `PORT`; do not set it manually. `render.yaml` sets `APP_ENV` and `MODEL_CACHE_DIR`; add the other variables under the service's **Environment** page. The browser uses the same origin for API requests in this deployment, so the `API_BASE_URL` and CORS settings can remain empty.
+
+If startup reports `Missing data file: charts.json`, confirm the service is deploying the latest commit from the standalone repository and that `PROCESSED_DIR` is `data/processed`. The committed `data/processed/charts.json` snapshot must be present in that repository; redeploy after correcting the repository or service environment.
 
 ### Free plan storage limits
 
